@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-restaurant",
+      "description": "Modern dark restaurant interior",
+      "imageUrl": "https://picsum.photos/seed/restaurant1/1200/800",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "menu-item-curry",
+      "description": "Green Chicken Curry",
+      "imageUrl": "https://picsum.photos/seed/curry/400/300",
+      "imageHint": "chicken curry"
+    },
+    {
+      "id": "menu-item-pasta",
+      "description": "Pesto Pasta",
+      "imageUrl": "https://picsum.photos/seed/pasta/400/300",
+      "imageHint": "pesto pasta"
+    }
+  ]
+}
